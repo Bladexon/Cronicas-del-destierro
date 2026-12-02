@@ -10,7 +10,7 @@ Este archivo le da a Claude Code el contexto completo del proyecto. Léelo enter
 - **Pasos pequeños:** propone y construye en pasos cortos que Alan pueda probar en Unity antes de seguir. No escribas cinco sistemas de golpe.
 - **El editor de Unity:** no puedes verlo. Cuando algo se configure en el editor (Inspector, Package Manager, crear prefabs, asignar referencias, capas, tags, NavMesh), da instrucciones exactas, paso a paso, con los nombres de los menús.
 - **Pregunta antes de:** instalar o quitar paquetes, cambiar Project Settings, borrar o mover assets que no creaste tú, o tocar escenas y prefabs del equipo.
-- **Git:** no hagas commit ni push a menos que Alan lo pida. Alan sube a `main`; el resto del equipo trabaja en branches. Commits y PRs **sin** líneas `Co-Authored-By`. Autor: Alan Alvarez (`Bladexon`), nunca otra cuenta configurada en su PC.
+- **Git:** no hagas commit ni push a menos que Alan lo pida. La versión inicial se subió a `main`; a partir de ahí, todo el equipo (Alan incluido) trabaja en branches. Commits y PRs **sin** líneas `Co-Authored-By`. Autor: Alan Alvarez (`Bladexon`), nunca otra cuenta configurada en su PC.
 - **Prioridad:** primero terminar el juego, después pulirlo. Si algo complica el alcance, dilo y propón la versión más simple que funcione.
 
 ## 2. El proyecto
